@@ -9,8 +9,7 @@ separately from the language model.
 ## Features
 
 - Five Streamlit pages: Dashboard, Investigate, Reports, Model Performance,
-  and Settings.
-- English, Hindi, and Telugu rule patterns for common UPI scam indicators.
+  and Settings.  
 - TF-IDF text classification with logistic regression, multinomial naive
   Bayes, and random forest candidates.
 - Local FAISS retrieval with source names and similarity scores.
@@ -173,11 +172,9 @@ and completeness contribute separately to the application’s risk score.
 
 ## Groq validation status
 
-The latest real run reported by the project owner had **4/4 received
-responses pass strict validation** and **6 requests return `RateLimitError`**.
-These are owner-reported results; no new Groq requests were made for this README. The
-application displays “Groq rate limit reached, try again later.” for that
-provider error and retains its fallback behavior.
+In a manual run, all 4 Groq responses received passed strict validation; 6
+other requests hit the rate limit. The app then shows “Groq rate limit reached,
+try again later.” and keeps its local findings.
 
 ## Limitations
 
