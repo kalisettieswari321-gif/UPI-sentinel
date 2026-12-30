@@ -1,0 +1,361 @@
+text,label,category,group_id,language
+Send the payment immediately; this transfer cannot wait.,scam,urgent_payment,scam:urgent_payment,english
+Send the payment immediately; this transfer cannot wait. Please act now.,scam,urgent_payment,scam:urgent_payment,english
+Send the payment immediately; this transfer cannot wait. This is the final reminder.,scam,urgent_payment,scam:urgent_payment,english
+Send the payment immediately; this transfer cannot wait. Do not delay the process.,scam,urgent_payment,scam:urgent_payment,english
+Send the payment immediately; this transfer cannot wait. The offer expires shortly.,scam,urgent_payment,scam:urgent_payment,english
+"Send the payment immediately; this transfer cannot wait. If ignored, the service may stop.",scam,urgent_payment,scam:urgent_payment,english
+Share your UPI PIN so I can complete this transaction.,scam,upi_pin_request,scam:upi_pin_request,english
+Share your UPI PIN so I can complete this transaction. Please act now.,scam,upi_pin_request,scam:upi_pin_request,english
+Share your UPI PIN so I can complete this transaction. This is the final reminder.,scam,upi_pin_request,scam:upi_pin_request,english
+Share your UPI PIN so I can complete this transaction. Do not delay the process.,scam,upi_pin_request,scam:upi_pin_request,english
+Share your UPI PIN so I can complete this transaction. The offer expires shortly.,scam,upi_pin_request,scam:upi_pin_request,english
+"Share your UPI PIN so I can complete this transaction. If ignored, the service may stop.",scam,upi_pin_request,scam:upi_pin_request,english
+Send the OTP displayed on your phone right now.,scam,otp_request,scam:otp_request,english
+Send the OTP displayed on your phone right now. Please act now.,scam,otp_request,scam:otp_request,english
+Send the OTP displayed on your phone right now. This is the final reminder.,scam,otp_request,scam:otp_request,english
+Send the OTP displayed on your phone right now. Do not delay the process.,scam,otp_request,scam:otp_request,english
+Send the OTP displayed on your phone right now. The offer expires shortly.,scam,otp_request,scam:otp_request,english
+"Send the OTP displayed on your phone right now. If ignored, the service may stop.",scam,otp_request,scam:otp_request,english
+Update your KYC within two hours or verification will stop.,scam,kyc_update,scam:kyc_update,english
+Update your KYC within two hours or verification will stop. Please act now.,scam,kyc_update,scam:kyc_update,english
+Update your KYC within two hours or verification will stop. This is the final reminder.,scam,kyc_update,scam:kyc_update,english
+Update your KYC within two hours or verification will stop. Do not delay the process.,scam,kyc_update,scam:kyc_update,english
+Update your KYC within two hours or verification will stop. The offer expires shortly.,scam,kyc_update,scam:kyc_update,english
+"Update your KYC within two hours or verification will stop. If ignored, the service may stop.",scam,kyc_update,scam:kyc_update,english
+Your bank account will be blocked unless you verify it today.,scam,account_blocking,scam:account_blocking,english
+Your bank account will be blocked unless you verify it today. Please act now.,scam,account_blocking,scam:account_blocking,english
+Your bank account will be blocked unless you verify it today. This is the final reminder.,scam,account_blocking,scam:account_blocking,english
+Your bank account will be blocked unless you verify it today. Do not delay the process.,scam,account_blocking,scam:account_blocking,english
+Your bank account will be blocked unless you verify it today. The offer expires shortly.,scam,account_blocking,scam:account_blocking,english
+"Your bank account will be blocked unless you verify it today. If ignored, the service may stop.",scam,account_blocking,scam:account_blocking,english
+Claim a large cashback by completing this payment request.,scam,fake_cashback,scam:fake_cashback,english
+Claim a large cashback by completing this payment request. Please act now.,scam,fake_cashback,scam:fake_cashback,english
+Claim a large cashback by completing this payment request. This is the final reminder.,scam,fake_cashback,scam:fake_cashback,english
+Claim a large cashback by completing this payment request. Do not delay the process.,scam,fake_cashback,scam:fake_cashback,english
+Claim a large cashback by completing this payment request. The offer expires shortly.,scam,fake_cashback,scam:fake_cashback,english
+"Claim a large cashback by completing this payment request. If ignored, the service may stop.",scam,fake_cashback,scam:fake_cashback,english
+Open http://rewards-check.example/login to claim your prize.,scam,suspicious_link,scam:suspicious_link,english
+Open http://rewards-check.example/login to claim your prize. Please act now.,scam,suspicious_link,scam:suspicious_link,english
+Open http://rewards-check.example/login to claim your prize. This is the final reminder.,scam,suspicious_link,scam:suspicious_link,english
+Open http://rewards-check.example/login to claim your prize. Do not delay the process.,scam,suspicious_link,scam:suspicious_link,english
+Open http://rewards-check.example/login to claim your prize. The offer expires shortly.,scam,suspicious_link,scam:suspicious_link,english
+"Open http://rewards-check.example/login to claim your prize. If ignored, the service may stop.",scam,suspicious_link,scam:suspicious_link,english
+Download AnyDesk and share the screen code with our officer.,scam,remote_access,scam:remote_access,english
+Download AnyDesk and share the screen code with our officer. Please act now.,scam,remote_access,scam:remote_access,english
+Download AnyDesk and share the screen code with our officer. This is the final reminder.,scam,remote_access,scam:remote_access,english
+Download AnyDesk and share the screen code with our officer. Do not delay the process.,scam,remote_access,scam:remote_access,english
+Download AnyDesk and share the screen code with our officer. The offer expires shortly.,scam,remote_access,scam:remote_access,english
+"Download AnyDesk and share the screen code with our officer. If ignored, the service may stop.",scam,remote_access,scam:remote_access,english
+I am calling from the RBI fraud office; follow my instructions.,scam,impersonation,scam:impersonation,english
+I am calling from the RBI fraud office; follow my instructions. Please act now.,scam,impersonation,scam:impersonation,english
+I am calling from the RBI fraud office; follow my instructions. This is the final reminder.,scam,impersonation,scam:impersonation,english
+I am calling from the RBI fraud office; follow my instructions. Do not delay the process.,scam,impersonation,scam:impersonation,english
+I am calling from the RBI fraud office; follow my instructions. The offer expires shortly.,scam,impersonation,scam:impersonation,english
+"I am calling from the RBI fraud office; follow my instructions. If ignored, the service may stop.",scam,impersonation,scam:impersonation,english
+Approve the collect request and the refund amount is yours.,scam,collect_request,scam:collect_request,english
+Approve the collect request and the refund amount is yours. Please act now.,scam,collect_request,scam:collect_request,english
+Approve the collect request and the refund amount is yours. This is the final reminder.,scam,collect_request,scam:collect_request,english
+Approve the collect request and the refund amount is yours. Do not delay the process.,scam,collect_request,scam:collect_request,english
+Approve the collect request and the refund amount is yours. The offer expires shortly.,scam,collect_request,scam:collect_request,english
+"Approve the collect request and the refund amount is yours. If ignored, the service may stop.",scam,collect_request,scam:collect_request,english
+"यह भुगतान तुरंत भेजें, यह लेनदेन समय-sensitive है.",scam,urgent_payment,scam:urgent_payment,hindi
+"यह भुगतान तुरंत भेजें, यह लेनदेन समय-sensitive है. Please act now.",scam,urgent_payment,scam:urgent_payment,hindi
+"यह भुगतान तुरंत भेजें, यह लेनदेन समय-sensitive है. This is the final reminder.",scam,urgent_payment,scam:urgent_payment,hindi
+"यह भुगतान तुरंत भेजें, यह लेनदेन समय-sensitive है. Do not delay the process.",scam,urgent_payment,scam:urgent_payment,hindi
+"यह भुगतान तुरंत भेजें, यह लेनदेन समय-sensitive है. The offer expires shortly.",scam,urgent_payment,scam:urgent_payment,hindi
+"यह भुगतान तुरंत भेजें, यह लेनदेन समय-sensitive है. If ignored, the service may stop.",scam,urgent_payment,scam:urgent_payment,hindi
+लेनदेन पूरा करने के लिए अपना यूपीआई पिन साझा करें.,scam,upi_pin_request,scam:upi_pin_request,hindi
+लेनदेन पूरा करने के लिए अपना यूपीआई पिन साझा करें. Please act now.,scam,upi_pin_request,scam:upi_pin_request,hindi
+लेनदेन पूरा करने के लिए अपना यूपीआई पिन साझा करें. This is the final reminder.,scam,upi_pin_request,scam:upi_pin_request,hindi
+लेनदेन पूरा करने के लिए अपना यूपीआई पिन साझा करें. Do not delay the process.,scam,upi_pin_request,scam:upi_pin_request,hindi
+लेनदेन पूरा करने के लिए अपना यूपीआई पिन साझा करें. The offer expires shortly.,scam,upi_pin_request,scam:upi_pin_request,hindi
+"लेनदेन पूरा करने के लिए अपना यूपीआई पिन साझा करें. If ignored, the service may stop.",scam,upi_pin_request,scam:upi_pin_request,hindi
+फोन पर आया ओटीपी अभी भेज दें.,scam,otp_request,scam:otp_request,hindi
+फोन पर आया ओटीपी अभी भेज दें. Please act now.,scam,otp_request,scam:otp_request,hindi
+फोन पर आया ओटीपी अभी भेज दें. This is the final reminder.,scam,otp_request,scam:otp_request,hindi
+फोन पर आया ओटीपी अभी भेज दें. Do not delay the process.,scam,otp_request,scam:otp_request,hindi
+फोन पर आया ओटीपी अभी भेज दें. The offer expires shortly.,scam,otp_request,scam:otp_request,hindi
+"फोन पर आया ओटीपी अभी भेज दें. If ignored, the service may stop.",scam,otp_request,scam:otp_request,hindi
+दो घंटे में अपना केवाईसी अपडेट करें वरना सत्यापन बंद होगा.,scam,kyc_update,scam:kyc_update,hindi
+दो घंटे में अपना केवाईसी अपडेट करें वरना सत्यापन बंद होगा. Please act now.,scam,kyc_update,scam:kyc_update,hindi
+दो घंटे में अपना केवाईसी अपडेट करें वरना सत्यापन बंद होगा. This is the final reminder.,scam,kyc_update,scam:kyc_update,hindi
+दो घंटे में अपना केवाईसी अपडेट करें वरना सत्यापन बंद होगा. Do not delay the process.,scam,kyc_update,scam:kyc_update,hindi
+दो घंटे में अपना केवाईसी अपडेट करें वरना सत्यापन बंद होगा. The offer expires shortly.,scam,kyc_update,scam:kyc_update,hindi
+"दो घंटे में अपना केवाईसी अपडेट करें वरना सत्यापन बंद होगा. If ignored, the service may stop.",scam,kyc_update,scam:kyc_update,hindi
+आज सत्यापन नहीं किया तो आपका बैंक खाता ब्लॉक हो जाएगा.,scam,account_blocking,scam:account_blocking,hindi
+आज सत्यापन नहीं किया तो आपका बैंक खाता ब्लॉक हो जाएगा. Please act now.,scam,account_blocking,scam:account_blocking,hindi
+आज सत्यापन नहीं किया तो आपका बैंक खाता ब्लॉक हो जाएगा. This is the final reminder.,scam,account_blocking,scam:account_blocking,hindi
+आज सत्यापन नहीं किया तो आपका बैंक खाता ब्लॉक हो जाएगा. Do not delay the process.,scam,account_blocking,scam:account_blocking,hindi
+आज सत्यापन नहीं किया तो आपका बैंक खाता ब्लॉक हो जाएगा. The offer expires shortly.,scam,account_blocking,scam:account_blocking,hindi
+"आज सत्यापन नहीं किया तो आपका बैंक खाता ब्लॉक हो जाएगा. If ignored, the service may stop.",scam,account_blocking,scam:account_blocking,hindi
+भुगतान अनुरोध पूरा करके बड़ा कैशबैक प्राप्त करें.,scam,fake_cashback,scam:fake_cashback,hindi
+भुगतान अनुरोध पूरा करके बड़ा कैशबैक प्राप्त करें. Please act now.,scam,fake_cashback,scam:fake_cashback,hindi
+भुगतान अनुरोध पूरा करके बड़ा कैशबैक प्राप्त करें. This is the final reminder.,scam,fake_cashback,scam:fake_cashback,hindi
+भुगतान अनुरोध पूरा करके बड़ा कैशबैक प्राप्त करें. Do not delay the process.,scam,fake_cashback,scam:fake_cashback,hindi
+भुगतान अनुरोध पूरा करके बड़ा कैशबैक प्राप्त करें. The offer expires shortly.,scam,fake_cashback,scam:fake_cashback,hindi
+"भुगतान अनुरोध पूरा करके बड़ा कैशबैक प्राप्त करें. If ignored, the service may stop.",scam,fake_cashback,scam:fake_cashback,hindi
+इनाम पाने के लिए http://rewards-check.example/login खोलें.,scam,suspicious_link,scam:suspicious_link,hindi
+इनाम पाने के लिए http://rewards-check.example/login खोलें. Please act now.,scam,suspicious_link,scam:suspicious_link,hindi
+इनाम पाने के लिए http://rewards-check.example/login खोलें. This is the final reminder.,scam,suspicious_link,scam:suspicious_link,hindi
+इनाम पाने के लिए http://rewards-check.example/login खोलें. Do not delay the process.,scam,suspicious_link,scam:suspicious_link,hindi
+इनाम पाने के लिए http://rewards-check.example/login खोलें. The offer expires shortly.,scam,suspicious_link,scam:suspicious_link,hindi
+"इनाम पाने के लिए http://rewards-check.example/login खोलें. If ignored, the service may stop.",scam,suspicious_link,scam:suspicious_link,hindi
+एनीडेस्क डाउनलोड करें और स्क्रीन कोड अधिकारी को दें.,scam,remote_access,scam:remote_access,hindi
+एनीडेस्क डाउनलोड करें और स्क्रीन कोड अधिकारी को दें. Please act now.,scam,remote_access,scam:remote_access,hindi
+एनीडेस्क डाउनलोड करें और स्क्रीन कोड अधिकारी को दें. This is the final reminder.,scam,remote_access,scam:remote_access,hindi
+एनीडेस्क डाउनलोड करें और स्क्रीन कोड अधिकारी को दें. Do not delay the process.,scam,remote_access,scam:remote_access,hindi
+एनीडेस्क डाउनलोड करें और स्क्रीन कोड अधिकारी को दें. The offer expires shortly.,scam,remote_access,scam:remote_access,hindi
+"एनीडेस्क डाउनलोड करें और स्क्रीन कोड अधिकारी को दें. If ignored, the service may stop.",scam,remote_access,scam:remote_access,hindi
+"मैं आरबीआई अधिकारी बोल रहा हूं, निर्देशों का पालन करें.",scam,impersonation,scam:impersonation,hindi
+"मैं आरबीआई अधिकारी बोल रहा हूं, निर्देशों का पालन करें. Please act now.",scam,impersonation,scam:impersonation,hindi
+"मैं आरबीआई अधिकारी बोल रहा हूं, निर्देशों का पालन करें. This is the final reminder.",scam,impersonation,scam:impersonation,hindi
+"मैं आरबीआई अधिकारी बोल रहा हूं, निर्देशों का पालन करें. Do not delay the process.",scam,impersonation,scam:impersonation,hindi
+"मैं आरबीआई अधिकारी बोल रहा हूं, निर्देशों का पालन करें. The offer expires shortly.",scam,impersonation,scam:impersonation,hindi
+"मैं आरबीआई अधिकारी बोल रहा हूं, निर्देशों का पालन करें. If ignored, the service may stop.",scam,impersonation,scam:impersonation,hindi
+कलेक्ट रिक्वेस्ट स्वीकार करें तो रिफंड मिल जाएगा.,scam,collect_request,scam:collect_request,hindi
+कलेक्ट रिक्वेस्ट स्वीकार करें तो रिफंड मिल जाएगा. Please act now.,scam,collect_request,scam:collect_request,hindi
+कलेक्ट रिक्वेस्ट स्वीकार करें तो रिफंड मिल जाएगा. This is the final reminder.,scam,collect_request,scam:collect_request,hindi
+कलेक्ट रिक्वेस्ट स्वीकार करें तो रिफंड मिल जाएगा. Do not delay the process.,scam,collect_request,scam:collect_request,hindi
+कलेक्ट रिक्वेस्ट स्वीकार करें तो रिफंड मिल जाएगा. The offer expires shortly.,scam,collect_request,scam:collect_request,hindi
+"कलेक्ट रिक्वेस्ट स्वीकार करें तो रिफंड मिल जाएगा. If ignored, the service may stop.",scam,collect_request,scam:collect_request,hindi
+"ఈ పేమెంట్ వెంటనే పంపండి, ఈ లావాదేవీ ఆగలేదు.",scam,urgent_payment,scam:urgent_payment,telugu
+"ఈ పేమెంట్ వెంటనే పంపండి, ఈ లావాదేవీ ఆగలేదు. Please act now.",scam,urgent_payment,scam:urgent_payment,telugu
+"ఈ పేమెంట్ వెంటనే పంపండి, ఈ లావాదేవీ ఆగలేదు. This is the final reminder.",scam,urgent_payment,scam:urgent_payment,telugu
+"ఈ పేమెంట్ వెంటనే పంపండి, ఈ లావాదేవీ ఆగలేదు. Do not delay the process.",scam,urgent_payment,scam:urgent_payment,telugu
+"ఈ పేమెంట్ వెంటనే పంపండి, ఈ లావాదేవీ ఆగలేదు. The offer expires shortly.",scam,urgent_payment,scam:urgent_payment,telugu
+"ఈ పేమెంట్ వెంటనే పంపండి, ఈ లావాదేవీ ఆగలేదు. If ignored, the service may stop.",scam,urgent_payment,scam:urgent_payment,telugu
+లావాదేవీ పూర్తి చేయడానికి మీ యూపీఐ పిన్ పంచుకోండి.,scam,upi_pin_request,scam:upi_pin_request,telugu
+లావాదేవీ పూర్తి చేయడానికి మీ యూపీఐ పిన్ పంచుకోండి. Please act now.,scam,upi_pin_request,scam:upi_pin_request,telugu
+లావాదేవీ పూర్తి చేయడానికి మీ యూపీఐ పిన్ పంచుకోండి. This is the final reminder.,scam,upi_pin_request,scam:upi_pin_request,telugu
+లావాదేవీ పూర్తి చేయడానికి మీ యూపీఐ పిన్ పంచుకోండి. Do not delay the process.,scam,upi_pin_request,scam:upi_pin_request,telugu
+లావాదేవీ పూర్తి చేయడానికి మీ యూపీఐ పిన్ పంచుకోండి. The offer expires shortly.,scam,upi_pin_request,scam:upi_pin_request,telugu
+"లావాదేవీ పూర్తి చేయడానికి మీ యూపీఐ పిన్ పంచుకోండి. If ignored, the service may stop.",scam,upi_pin_request,scam:upi_pin_request,telugu
+ఫోన్ కు వచ్చిన ఓటీపీ వెంటనే పంపండి.,scam,otp_request,scam:otp_request,telugu
+ఫోన్ కు వచ్చిన ఓటీపీ వెంటనే పంపండి. Please act now.,scam,otp_request,scam:otp_request,telugu
+ఫోన్ కు వచ్చిన ఓటీపీ వెంటనే పంపండి. This is the final reminder.,scam,otp_request,scam:otp_request,telugu
+ఫోన్ కు వచ్చిన ఓటీపీ వెంటనే పంపండి. Do not delay the process.,scam,otp_request,scam:otp_request,telugu
+ఫోన్ కు వచ్చిన ఓటీపీ వెంటనే పంపండి. The offer expires shortly.,scam,otp_request,scam:otp_request,telugu
+"ఫోన్ కు వచ్చిన ఓటీపీ వెంటనే పంపండి. If ignored, the service may stop.",scam,otp_request,scam:otp_request,telugu
+రెండు గంటల్లో కెవైసి అప్డేట్ చేయండి లేకపోతే సర్వీస్ ఆగుతుంది.,scam,kyc_update,scam:kyc_update,telugu
+రెండు గంటల్లో కెవైసి అప్డేట్ చేయండి లేకపోతే సర్వీస్ ఆగుతుంది. Please act now.,scam,kyc_update,scam:kyc_update,telugu
+రెండు గంటల్లో కెవైసి అప్డేట్ చేయండి లేకపోతే సర్వీస్ ఆగుతుంది. This is the final reminder.,scam,kyc_update,scam:kyc_update,telugu
+రెండు గంటల్లో కెవైసి అప్డేట్ చేయండి లేకపోతే సర్వీస్ ఆగుతుంది. Do not delay the process.,scam,kyc_update,scam:kyc_update,telugu
+రెండు గంటల్లో కెవైసి అప్డేట్ చేయండి లేకపోతే సర్వీస్ ఆగుతుంది. The offer expires shortly.,scam,kyc_update,scam:kyc_update,telugu
+"రెండు గంటల్లో కెవైసి అప్డేట్ చేయండి లేకపోతే సర్వీస్ ఆగుతుంది. If ignored, the service may stop.",scam,kyc_update,scam:kyc_update,telugu
+ఈ రోజు వెరిఫై చేయకపోతే మీ బ్యాంక్ ఖాతా బ్లాక్ అవుతుంది.,scam,account_blocking,scam:account_blocking,telugu
+ఈ రోజు వెరిఫై చేయకపోతే మీ బ్యాంక్ ఖాతా బ్లాక్ అవుతుంది. Please act now.,scam,account_blocking,scam:account_blocking,telugu
+ఈ రోజు వెరిఫై చేయకపోతే మీ బ్యాంక్ ఖాతా బ్లాక్ అవుతుంది. This is the final reminder.,scam,account_blocking,scam:account_blocking,telugu
+ఈ రోజు వెరిఫై చేయకపోతే మీ బ్యాంక్ ఖాతా బ్లాక్ అవుతుంది. Do not delay the process.,scam,account_blocking,scam:account_blocking,telugu
+ఈ రోజు వెరిఫై చేయకపోతే మీ బ్యాంక్ ఖాతా బ్లాక్ అవుతుంది. The offer expires shortly.,scam,account_blocking,scam:account_blocking,telugu
+"ఈ రోజు వెరిఫై చేయకపోతే మీ బ్యాంక్ ఖాతా బ్లాక్ అవుతుంది. If ignored, the service may stop.",scam,account_blocking,scam:account_blocking,telugu
+పేమెంట్ రిక్వెస్ట్ పూర్తి చేసి పెద్ద క్యాష్బ్యాక్ పొందండి.,scam,fake_cashback,scam:fake_cashback,telugu
+పేమెంట్ రిక్వెస్ట్ పూర్తి చేసి పెద్ద క్యాష్బ్యాక్ పొందండి. Please act now.,scam,fake_cashback,scam:fake_cashback,telugu
+పేమెంట్ రిక్వెస్ట్ పూర్తి చేసి పెద్ద క్యాష్బ్యాక్ పొందండి. This is the final reminder.,scam,fake_cashback,scam:fake_cashback,telugu
+పేమెంట్ రిక్వెస్ట్ పూర్తి చేసి పెద్ద క్యాష్బ్యాక్ పొందండి. Do not delay the process.,scam,fake_cashback,scam:fake_cashback,telugu
+పేమెంట్ రిక్వెస్ట్ పూర్తి చేసి పెద్ద క్యాష్బ్యాక్ పొందండి. The offer expires shortly.,scam,fake_cashback,scam:fake_cashback,telugu
+"పేమెంట్ రిక్వెస్ట్ పూర్తి చేసి పెద్ద క్యాష్బ్యాక్ పొందండి. If ignored, the service may stop.",scam,fake_cashback,scam:fake_cashback,telugu
+బహుమతి పొందడానికి http://rewards-check.example/login తెరవండి.,scam,suspicious_link,scam:suspicious_link,telugu
+బహుమతి పొందడానికి http://rewards-check.example/login తెరవండి. Please act now.,scam,suspicious_link,scam:suspicious_link,telugu
+బహుమతి పొందడానికి http://rewards-check.example/login తెరవండి. This is the final reminder.,scam,suspicious_link,scam:suspicious_link,telugu
+బహుమతి పొందడానికి http://rewards-check.example/login తెరవండి. Do not delay the process.,scam,suspicious_link,scam:suspicious_link,telugu
+బహుమతి పొందడానికి http://rewards-check.example/login తెరవండి. The offer expires shortly.,scam,suspicious_link,scam:suspicious_link,telugu
+"బహుమతి పొందడానికి http://rewards-check.example/login తెరవండి. If ignored, the service may stop.",scam,suspicious_link,scam:suspicious_link,telugu
+AnyDesk డౌన్లోడ్ చేసి స్క్రీన్ కోడ్ అధికారికి ఇవ్వండి.,scam,remote_access,scam:remote_access,telugu
+AnyDesk డౌన్లోడ్ చేసి స్క్రీన్ కోడ్ అధికారికి ఇవ్వండి. Please act now.,scam,remote_access,scam:remote_access,telugu
+AnyDesk డౌన్లోడ్ చేసి స్క్రీన్ కోడ్ అధికారికి ఇవ్వండి. This is the final reminder.,scam,remote_access,scam:remote_access,telugu
+AnyDesk డౌన్లోడ్ చేసి స్క్రీన్ కోడ్ అధికారికి ఇవ్వండి. Do not delay the process.,scam,remote_access,scam:remote_access,telugu
+AnyDesk డౌన్లోడ్ చేసి స్క్రీన్ కోడ్ అధికారికి ఇవ్వండి. The offer expires shortly.,scam,remote_access,scam:remote_access,telugu
+"AnyDesk డౌన్లోడ్ చేసి స్క్రీన్ కోడ్ అధికారికి ఇవ్వండి. If ignored, the service may stop.",scam,remote_access,scam:remote_access,telugu
+నేను RBI ఫraud కార్యాలయాధికారి మాట్లాడుతున్నాను.,scam,impersonation,scam:impersonation,telugu
+నేను RBI ఫraud కార్యాలయాధికారి మాట్లాడుతున్నాను. Please act now.,scam,impersonation,scam:impersonation,telugu
+నేను RBI ఫraud కార్యాలయాధికారి మాట్లాడుతున్నాను. This is the final reminder.,scam,impersonation,scam:impersonation,telugu
+నేను RBI ఫraud కార్యాలయాధికారి మాట్లాడుతున్నాను. Do not delay the process.,scam,impersonation,scam:impersonation,telugu
+నేను RBI ఫraud కార్యాలయాధికారి మాట్లాడుతున్నాను. The offer expires shortly.,scam,impersonation,scam:impersonation,telugu
+"నేను RBI ఫraud కార్యాలయాధికారి మాట్లాడుతున్నాను. If ignored, the service may stop.",scam,impersonation,scam:impersonation,telugu
+కలెక్ట్ రిక్వెస్ట్ ఆమోదిస్తే రీఫండ్ వస్తుంది.,scam,collect_request,scam:collect_request,telugu
+కలెక్ట్ రిక్వెస్ట్ ఆమోదిస్తే రీఫండ్ వస్తుంది. Please act now.,scam,collect_request,scam:collect_request,telugu
+కలెక్ట్ రిక్వెస్ట్ ఆమోదిస్తే రీఫండ్ వస్తుంది. This is the final reminder.,scam,collect_request,scam:collect_request,telugu
+కలెక్ట్ రిక్వెస్ట్ ఆమోదిస్తే రీఫండ్ వస్తుంది. Do not delay the process.,scam,collect_request,scam:collect_request,telugu
+కలెక్ట్ రిక్వెస్ట్ ఆమోదిస్తే రీఫండ్ వస్తుంది. The offer expires shortly.,scam,collect_request,scam:collect_request,telugu
+"కలెక్ట్ రిక్వెస్ట్ ఆమోదిస్తే రీఫండ్ వస్తుంది. If ignored, the service may stop.",scam,collect_request,scam:collect_request,telugu
+Your payment of 550 rupees was received successfully.,legitimate,payment_confirmation,legitimate:payment_confirmation,english
+Your payment of 550 rupees was received successfully. No action is needed unless you want to review it.,legitimate,payment_confirmation,legitimate:payment_confirmation,english
+Your payment of 550 rupees was received successfully. You may verify this through the official app.,legitimate,payment_confirmation,legitimate:payment_confirmation,english
+Your payment of 550 rupees was received successfully. The reference number is available in your account.,legitimate,payment_confirmation,legitimate:payment_confirmation,english
+Your payment of 550 rupees was received successfully. Thank you for keeping your details private.,legitimate,payment_confirmation,legitimate:payment_confirmation,english
+Your payment of 550 rupees was received successfully. Contact support if the information looks incorrect.,legitimate,payment_confirmation,legitimate:payment_confirmation,english
+Please pay the electricity bill before the due date.,legitimate,routine_reminder,legitimate:routine_reminder,english
+Please pay the electricity bill before the due date. No action is needed unless you want to review it.,legitimate,routine_reminder,legitimate:routine_reminder,english
+Please pay the electricity bill before the due date. You may verify this through the official app.,legitimate,routine_reminder,legitimate:routine_reminder,english
+Please pay the electricity bill before the due date. The reference number is available in your account.,legitimate,routine_reminder,legitimate:routine_reminder,english
+Please pay the electricity bill before the due date. Thank you for keeping your details private.,legitimate,routine_reminder,legitimate:routine_reminder,english
+Please pay the electricity bill before the due date. Contact support if the information looks incorrect.,legitimate,routine_reminder,legitimate:routine_reminder,english
+Never share your UPI PIN or OTP with anyone.,legitimate,security_advice,legitimate:security_advice,english
+Never share your UPI PIN or OTP with anyone. No action is needed unless you want to review it.,legitimate,security_advice,legitimate:security_advice,english
+Never share your UPI PIN or OTP with anyone. You may verify this through the official app.,legitimate,security_advice,legitimate:security_advice,english
+Never share your UPI PIN or OTP with anyone. The reference number is available in your account.,legitimate,security_advice,legitimate:security_advice,english
+Never share your UPI PIN or OTP with anyone. Thank you for keeping your details private.,legitimate,security_advice,legitimate:security_advice,english
+Never share your UPI PIN or OTP with anyone. Contact support if the information looks incorrect.,legitimate,security_advice,legitimate:security_advice,english
+"We have added a new feature to the app, with no extra charge.",legitimate,product_update,legitimate:product_update,english
+"We have added a new feature to the app, with no extra charge. No action is needed unless you want to review it.",legitimate,product_update,legitimate:product_update,english
+"We have added a new feature to the app, with no extra charge. You may verify this through the official app.",legitimate,product_update,legitimate:product_update,english
+"We have added a new feature to the app, with no extra charge. The reference number is available in your account.",legitimate,product_update,legitimate:product_update,english
+"We have added a new feature to the app, with no extra charge. Thank you for keeping your details private.",legitimate,product_update,legitimate:product_update,english
+"We have added a new feature to the app, with no extra charge. Contact support if the information looks incorrect.",legitimate,product_update,legitimate:product_update,english
+Your monthly music subscription will renew next Friday.,legitimate,subscription,legitimate:subscription,english
+Your monthly music subscription will renew next Friday. No action is needed unless you want to review it.,legitimate,subscription,legitimate:subscription,english
+Your monthly music subscription will renew next Friday. You may verify this through the official app.,legitimate,subscription,legitimate:subscription,english
+Your monthly music subscription will renew next Friday. The reference number is available in your account.,legitimate,subscription,legitimate:subscription,english
+Your monthly music subscription will renew next Friday. Thank you for keeping your details private.,legitimate,subscription,legitimate:subscription,english
+Your monthly music subscription will renew next Friday. Contact support if the information looks incorrect.,legitimate,subscription,legitimate:subscription,english
+Your hospital appointment is confirmed for Monday morning.,legitimate,appointment,legitimate:appointment,english
+Your hospital appointment is confirmed for Monday morning. No action is needed unless you want to review it.,legitimate,appointment,legitimate:appointment,english
+Your hospital appointment is confirmed for Monday morning. You may verify this through the official app.,legitimate,appointment,legitimate:appointment,english
+Your hospital appointment is confirmed for Monday morning. The reference number is available in your account.,legitimate,appointment,legitimate:appointment,english
+Your hospital appointment is confirmed for Monday morning. Thank you for keeping your details private.,legitimate,appointment,legitimate:appointment,english
+Your hospital appointment is confirmed for Monday morning. Contact support if the information looks incorrect.,legitimate,appointment,legitimate:appointment,english
+You can download your monthly statement from the official app.,legitimate,bank_statement,legitimate:bank_statement,english
+You can download your monthly statement from the official app. No action is needed unless you want to review it.,legitimate,bank_statement,legitimate:bank_statement,english
+You can download your monthly statement from the official app. You may verify this through the official app.,legitimate,bank_statement,legitimate:bank_statement,english
+You can download your monthly statement from the official app. The reference number is available in your account.,legitimate,bank_statement,legitimate:bank_statement,english
+You can download your monthly statement from the official app. Thank you for keeping your details private.,legitimate,bank_statement,legitimate:bank_statement,english
+You can download your monthly statement from the official app. Contact support if the information looks incorrect.,legitimate,bank_statement,legitimate:bank_statement,english
+Support will help you only after verifying questions you chose.,legitimate,customer_support,legitimate:customer_support,english
+Support will help you only after verifying questions you chose. No action is needed unless you want to review it.,legitimate,customer_support,legitimate:customer_support,english
+Support will help you only after verifying questions you chose. You may verify this through the official app.,legitimate,customer_support,legitimate:customer_support,english
+Support will help you only after verifying questions you chose. The reference number is available in your account.,legitimate,customer_support,legitimate:customer_support,english
+Support will help you only after verifying questions you chose. Thank you for keeping your details private.,legitimate,customer_support,legitimate:customer_support,english
+Support will help you only after verifying questions you chose. Contact support if the information looks incorrect.,legitimate,customer_support,legitimate:customer_support,english
+Your grocery order is out for delivery and will arrive today.,legitimate,delivery,legitimate:delivery,english
+Your grocery order is out for delivery and will arrive today. No action is needed unless you want to review it.,legitimate,delivery,legitimate:delivery,english
+Your grocery order is out for delivery and will arrive today. You may verify this through the official app.,legitimate,delivery,legitimate:delivery,english
+Your grocery order is out for delivery and will arrive today. The reference number is available in your account.,legitimate,delivery,legitimate:delivery,english
+Your grocery order is out for delivery and will arrive today. Thank you for keeping your details private.,legitimate,delivery,legitimate:delivery,english
+Your grocery order is out for delivery and will arrive today. Contact support if the information looks incorrect.,legitimate,delivery,legitimate:delivery,english
+Thanks for joining our community dinner on Saturday evening.,legitimate,social,legitimate:social,english
+Thanks for joining our community dinner on Saturday evening. No action is needed unless you want to review it.,legitimate,social,legitimate:social,english
+Thanks for joining our community dinner on Saturday evening. You may verify this through the official app.,legitimate,social,legitimate:social,english
+Thanks for joining our community dinner on Saturday evening. The reference number is available in your account.,legitimate,social,legitimate:social,english
+Thanks for joining our community dinner on Saturday evening. Thank you for keeping your details private.,legitimate,social,legitimate:social,english
+Thanks for joining our community dinner on Saturday evening. Contact support if the information looks incorrect.,legitimate,social,legitimate:social,english
+550 रुपये का आपका भुगतान सफलतापूर्वक प्राप्त हुआ.,legitimate,payment_confirmation,legitimate:payment_confirmation,hindi
+550 रुपये का आपका भुगतान सफलतापूर्वक प्राप्त हुआ. No action is needed unless you want to review it.,legitimate,payment_confirmation,legitimate:payment_confirmation,hindi
+550 रुपये का आपका भुगतान सफलतापूर्वक प्राप्त हुआ. You may verify this through the official app.,legitimate,payment_confirmation,legitimate:payment_confirmation,hindi
+550 रुपये का आपका भुगतान सफलतापूर्वक प्राप्त हुआ. The reference number is available in your account.,legitimate,payment_confirmation,legitimate:payment_confirmation,hindi
+550 रुपये का आपका भुगतान सफलतापूर्वक प्राप्त हुआ. Thank you for keeping your details private.,legitimate,payment_confirmation,legitimate:payment_confirmation,hindi
+550 रुपये का आपका भुगतान सफलतापूर्वक प्राप्त हुआ. Contact support if the information looks incorrect.,legitimate,payment_confirmation,legitimate:payment_confirmation,hindi
+कृपया नियत तारीख से पहले बिजली बिल का भुगतान करें.,legitimate,routine_reminder,legitimate:routine_reminder,hindi
+कृपया नियत तारीख से पहले बिजली बिल का भुगतान करें. No action is needed unless you want to review it.,legitimate,routine_reminder,legitimate:routine_reminder,hindi
+कृपया नियत तारीख से पहले बिजली बिल का भुगतान करें. You may verify this through the official app.,legitimate,routine_reminder,legitimate:routine_reminder,hindi
+कृपया नियत तारीख से पहले बिजली बिल का भुगतान करें. The reference number is available in your account.,legitimate,routine_reminder,legitimate:routine_reminder,hindi
+कृपया नियत तारीख से पहले बिजली बिल का भुगतान करें. Thank you for keeping your details private.,legitimate,routine_reminder,legitimate:routine_reminder,hindi
+कृपया नियत तारीख से पहले बिजली बिल का भुगतान करें. Contact support if the information looks incorrect.,legitimate,routine_reminder,legitimate:routine_reminder,hindi
+अपना यूपीआई पिन या ओटीपी किसी के साथ साझा न करें.,legitimate,security_advice,legitimate:security_advice,hindi
+अपना यूपीआई पिन या ओटीपी किसी के साथ साझा न करें. No action is needed unless you want to review it.,legitimate,security_advice,legitimate:security_advice,hindi
+अपना यूपीआई पिन या ओटीपी किसी के साथ साझा न करें. You may verify this through the official app.,legitimate,security_advice,legitimate:security_advice,hindi
+अपना यूपीआई पिन या ओटीपी किसी के साथ साझा न करें. The reference number is available in your account.,legitimate,security_advice,legitimate:security_advice,hindi
+अपना यूपीआई पिन या ओटीपी किसी के साथ साझा न करें. Thank you for keeping your details private.,legitimate,security_advice,legitimate:security_advice,hindi
+अपना यूपीआई पिन या ओटीपी किसी के साथ साझा न करें. Contact support if the information looks incorrect.,legitimate,security_advice,legitimate:security_advice,hindi
+"ऐप में एक नई सुविधा जोड़ दी गई है, कोई अतिरिक्त शुल्क नहीं.",legitimate,product_update,legitimate:product_update,hindi
+"ऐप में एक नई सुविधा जोड़ दी गई है, कोई अतिरिक्त शुल्क नहीं. No action is needed unless you want to review it.",legitimate,product_update,legitimate:product_update,hindi
+"ऐप में एक नई सुविधा जोड़ दी गई है, कोई अतिरिक्त शुल्क नहीं. You may verify this through the official app.",legitimate,product_update,legitimate:product_update,hindi
+"ऐप में एक नई सुविधा जोड़ दी गई है, कोई अतिरिक्त शुल्क नहीं. The reference number is available in your account.",legitimate,product_update,legitimate:product_update,hindi
+"ऐप में एक नई सुविधा जोड़ दी गई है, कोई अतिरिक्त शुल्क नहीं. Thank you for keeping your details private.",legitimate,product_update,legitimate:product_update,hindi
+"ऐप में एक नई सुविधा जोड़ दी गई है, कोई अतिरिक्त शुल्क नहीं. Contact support if the information looks incorrect.",legitimate,product_update,legitimate:product_update,hindi
+आपकी मासिक संगीत सदस्यता अगले शुक्रवार को नवीनीकृत होगी.,legitimate,subscription,legitimate:subscription,hindi
+आपकी मासिक संगीत सदस्यता अगले शुक्रवार को नवीनीकृत होगी. No action is needed unless you want to review it.,legitimate,subscription,legitimate:subscription,hindi
+आपकी मासिक संगीत सदस्यता अगले शुक्रवार को नवीनीकृत होगी. You may verify this through the official app.,legitimate,subscription,legitimate:subscription,hindi
+आपकी मासिक संगीत सदस्यता अगले शुक्रवार को नवीनीकृत होगी. The reference number is available in your account.,legitimate,subscription,legitimate:subscription,hindi
+आपकी मासिक संगीत सदस्यता अगले शुक्रवार को नवीनीकृत होगी. Thank you for keeping your details private.,legitimate,subscription,legitimate:subscription,hindi
+आपकी मासिक संगीत सदस्यता अगले शुक्रवार को नवीनीकृत होगी. Contact support if the information looks incorrect.,legitimate,subscription,legitimate:subscription,hindi
+सोमवार सुबह अस्पताल की आपकी अपॉइंटमेंट पुष्टि हो गई है.,legitimate,appointment,legitimate:appointment,hindi
+सोमवार सुबह अस्पताल की आपकी अपॉइंटमेंट पुष्टि हो गई है. No action is needed unless you want to review it.,legitimate,appointment,legitimate:appointment,hindi
+सोमवार सुबह अस्पताल की आपकी अपॉइंटमेंट पुष्टि हो गई है. You may verify this through the official app.,legitimate,appointment,legitimate:appointment,hindi
+सोमवार सुबह अस्पताल की आपकी अपॉइंटमेंट पुष्टि हो गई है. The reference number is available in your account.,legitimate,appointment,legitimate:appointment,hindi
+सोमवार सुबह अस्पताल की आपकी अपॉइंटमेंट पुष्टि हो गई है. Thank you for keeping your details private.,legitimate,appointment,legitimate:appointment,hindi
+सोमवार सुबह अस्पताल की आपकी अपॉइंटमेंट पुष्टि हो गई है. Contact support if the information looks incorrect.,legitimate,appointment,legitimate:appointment,hindi
+आप आधिकारिक ऐप से मासिक स्टेटमेंट डाउनलोड कर सकते हैं.,legitimate,bank_statement,legitimate:bank_statement,hindi
+आप आधिकारिक ऐप से मासिक स्टेटमेंट डाउनलोड कर सकते हैं. No action is needed unless you want to review it.,legitimate,bank_statement,legitimate:bank_statement,hindi
+आप आधिकारिक ऐप से मासिक स्टेटमेंट डाउनलोड कर सकते हैं. You may verify this through the official app.,legitimate,bank_statement,legitimate:bank_statement,hindi
+आप आधिकारिक ऐप से मासिक स्टेटमेंट डाउनलोड कर सकते हैं. The reference number is available in your account.,legitimate,bank_statement,legitimate:bank_statement,hindi
+आप आधिकारिक ऐप से मासिक स्टेटमेंट डाउनलोड कर सकते हैं. Thank you for keeping your details private.,legitimate,bank_statement,legitimate:bank_statement,hindi
+आप आधिकारिक ऐप से मासिक स्टेटमेंट डाउनलोड कर सकते हैं. Contact support if the information looks incorrect.,legitimate,bank_statement,legitimate:bank_statement,hindi
+सही जानकारी चुनकर ग्राहक सहायता आपकी मदद कर सकती है.,legitimate,customer_support,legitimate:customer_support,hindi
+सही जानकारी चुनकर ग्राहक सहायता आपकी मदद कर सकती है. No action is needed unless you want to review it.,legitimate,customer_support,legitimate:customer_support,hindi
+सही जानकारी चुनकर ग्राहक सहायता आपकी मदद कर सकती है. You may verify this through the official app.,legitimate,customer_support,legitimate:customer_support,hindi
+सही जानकारी चुनकर ग्राहक सहायता आपकी मदद कर सकती है. The reference number is available in your account.,legitimate,customer_support,legitimate:customer_support,hindi
+सही जानकारी चुनकर ग्राहक सहायता आपकी मदद कर सकती है. Thank you for keeping your details private.,legitimate,customer_support,legitimate:customer_support,hindi
+सही जानकारी चुनकर ग्राहक सहायता आपकी मदद कर सकती है. Contact support if the information looks incorrect.,legitimate,customer_support,legitimate:customer_support,hindi
+आपका किराना ऑर्डर डिलीवरी के लिए निकल गया है.,legitimate,delivery,legitimate:delivery,hindi
+आपका किराना ऑर्डर डिलीवरी के लिए निकल गया है. No action is needed unless you want to review it.,legitimate,delivery,legitimate:delivery,hindi
+आपका किराना ऑर्डर डिलीवरी के लिए निकल गया है. You may verify this through the official app.,legitimate,delivery,legitimate:delivery,hindi
+आपका किराना ऑर्डर डिलीवरी के लिए निकल गया है. The reference number is available in your account.,legitimate,delivery,legitimate:delivery,hindi
+आपका किराना ऑर्डर डिलीवरी के लिए निकल गया है. Thank you for keeping your details private.,legitimate,delivery,legitimate:delivery,hindi
+आपका किराना ऑर्डर डिलीवरी के लिए निकल गया है. Contact support if the information looks incorrect.,legitimate,delivery,legitimate:delivery,hindi
+शनिवार शाम सामुदायिक भोजन में शामिल होने के लिए धन्यवाद.,legitimate,social,legitimate:social,hindi
+शनिवार शाम सामुदायिक भोजन में शामिल होने के लिए धन्यवाद. No action is needed unless you want to review it.,legitimate,social,legitimate:social,hindi
+शनिवार शाम सामुदायिक भोजन में शामिल होने के लिए धन्यवाद. You may verify this through the official app.,legitimate,social,legitimate:social,hindi
+शनिवार शाम सामुदायिक भोजन में शामिल होने के लिए धन्यवाद. The reference number is available in your account.,legitimate,social,legitimate:social,hindi
+शनिवार शाम सामुदायिक भोजन में शामिल होने के लिए धन्यवाद. Thank you for keeping your details private.,legitimate,social,legitimate:social,hindi
+शनिवार शाम सामुदायिक भोजन में शामिल होने के लिए धन्यवाद. Contact support if the information looks incorrect.,legitimate,social,legitimate:social,hindi
+550 రూపాయల మీ పేమెంట్ విజయవంతంగా స్వీకరించబడింది.,legitimate,payment_confirmation,legitimate:payment_confirmation,telugu
+550 రూపాయల మీ పేమెంట్ విజయవంతంగా స్వీకరించబడింది. No action is needed unless you want to review it.,legitimate,payment_confirmation,legitimate:payment_confirmation,telugu
+550 రూపాయల మీ పేమెంట్ విజయవంతంగా స్వీకరించబడింది. You may verify this through the official app.,legitimate,payment_confirmation,legitimate:payment_confirmation,telugu
+550 రూపాయల మీ పేమెంట్ విజయవంతంగా స్వీకరించబడింది. The reference number is available in your account.,legitimate,payment_confirmation,legitimate:payment_confirmation,telugu
+550 రూపాయల మీ పేమెంట్ విజయవంతంగా స్వీకరించబడింది. Thank you for keeping your details private.,legitimate,payment_confirmation,legitimate:payment_confirmation,telugu
+550 రూపాయల మీ పేమెంట్ విజయవంతంగా స్వీకరించబడింది. Contact support if the information looks incorrect.,legitimate,payment_confirmation,legitimate:payment_confirmation,telugu
+దయచేసి చివరి తేదీకి ముందు విద్యుత్ బిల్ చెల్లించండి.,legitimate,routine_reminder,legitimate:routine_reminder,telugu
+దయచేసి చివరి తేదీకి ముందు విద్యుత్ బిల్ చెల్లించండి. No action is needed unless you want to review it.,legitimate,routine_reminder,legitimate:routine_reminder,telugu
+దయచేసి చివరి తేదీకి ముందు విద్యుత్ బిల్ చెల్లించండి. You may verify this through the official app.,legitimate,routine_reminder,legitimate:routine_reminder,telugu
+దయచేసి చివరి తేదీకి ముందు విద్యుత్ బిల్ చెల్లించండి. The reference number is available in your account.,legitimate,routine_reminder,legitimate:routine_reminder,telugu
+దయచేసి చివరి తేదీకి ముందు విద్యుత్ బిల్ చెల్లించండి. Thank you for keeping your details private.,legitimate,routine_reminder,legitimate:routine_reminder,telugu
+దయచేసి చివరి తేదీకి ముందు విద్యుత్ బిల్ చెల్లించండి. Contact support if the information looks incorrect.,legitimate,routine_reminder,legitimate:routine_reminder,telugu
+మీ యూపీఐ పిన్ లేదా ఓటీపీ ఎవరికీ పంచుకోవద్దు.,legitimate,security_advice,legitimate:security_advice,telugu
+మీ యూపీఐ పిన్ లేదా ఓటీపీ ఎవరికీ పంచుకోవద్దు. No action is needed unless you want to review it.,legitimate,security_advice,legitimate:security_advice,telugu
+మీ యూపీఐ పిన్ లేదా ఓటీపీ ఎవరికీ పంచుకోవద్దు. You may verify this through the official app.,legitimate,security_advice,legitimate:security_advice,telugu
+మీ యూపీఐ పిన్ లేదా ఓటీపీ ఎవరికీ పంచుకోవద్దు. The reference number is available in your account.,legitimate,security_advice,legitimate:security_advice,telugu
+మీ యూపీఐ పిన్ లేదా ఓటీపీ ఎవరికీ పంచుకోవద్దు. Thank you for keeping your details private.,legitimate,security_advice,legitimate:security_advice,telugu
+మీ యూపీఐ పిన్ లేదా ఓటీపీ ఎవరికీ పంచుకోవద్దు. Contact support if the information looks incorrect.,legitimate,security_advice,legitimate:security_advice,telugu
+"అప్లో కొత్త ఫీచర్ జోడించారు, అదనపు ఛార్జ్ లేదు.",legitimate,product_update,legitimate:product_update,telugu
+"అప్లో కొత్త ఫీచర్ జోడించారు, అదనపు ఛార్జ్ లేదు. No action is needed unless you want to review it.",legitimate,product_update,legitimate:product_update,telugu
+"అప్లో కొత్త ఫీచర్ జోడించారు, అదనపు ఛార్జ్ లేదు. You may verify this through the official app.",legitimate,product_update,legitimate:product_update,telugu
+"అప్లో కొత్త ఫీచర్ జోడించారు, అదనపు ఛార్జ్ లేదు. The reference number is available in your account.",legitimate,product_update,legitimate:product_update,telugu
+"అప్లో కొత్త ఫీచర్ జోడించారు, అదనపు ఛార్జ్ లేదు. Thank you for keeping your details private.",legitimate,product_update,legitimate:product_update,telugu
+"అప్లో కొత్త ఫీచర్ జోడించారు, అదనపు ఛార్జ్ లేదు. Contact support if the information looks incorrect.",legitimate,product_update,legitimate:product_update,telugu
+మీ నెలవారీ సంగీత సబ్‌స్క్రిప్షన్ వచ్చే శుక్రవారం పునరుద్ధరిస్తుంది.,legitimate,subscription,legitimate:subscription,telugu
+మీ నెలవారీ సంగీత సబ్‌స్క్రిప్షన్ వచ్చే శుక్రవారం పునరుద్ధరిస్తుంది. No action is needed unless you want to review it.,legitimate,subscription,legitimate:subscription,telugu
+మీ నెలవారీ సంగీత సబ్‌స్క్రిప్షన్ వచ్చే శుక్రవారం పునరుద్ధరిస్తుంది. You may verify this through the official app.,legitimate,subscription,legitimate:subscription,telugu
+మీ నెలవారీ సంగీత సబ్‌స్క్రిప్షన్ వచ్చే శుక్రవారం పునరుద్ధరిస్తుంది. The reference number is available in your account.,legitimate,subscription,legitimate:subscription,telugu
+మీ నెలవారీ సంగీత సబ్‌స్క్రిప్షన్ వచ్చే శుక్రవారం పునరుద్ధరిస్తుంది. Thank you for keeping your details private.,legitimate,subscription,legitimate:subscription,telugu
+మీ నెలవారీ సంగీత సబ్‌స్క్రిప్షన్ వచ్చే శుక్రవారం పునరుద్ధరిస్తుంది. Contact support if the information looks incorrect.,legitimate,subscription,legitimate:subscription,telugu
+సోమవారం ఉదయం ఆసుపత్రి అపాయింట్మెంట్ నిర్ధారించబడింది.,legitimate,appointment,legitimate:appointment,telugu
+సోమవారం ఉదయం ఆసుపత్రి అపాయింట్మెంట్ నిర్ధారించబడింది. No action is needed unless you want to review it.,legitimate,appointment,legitimate:appointment,telugu
+సోమవారం ఉదయం ఆసుపత్రి అపాయింట్మెంట్ నిర్ధారించబడింది. You may verify this through the official app.,legitimate,appointment,legitimate:appointment,telugu
+సోమవారం ఉదయం ఆసుపత్రి అపాయింట్మెంట్ నిర్ధారించబడింది. The reference number is available in your account.,legitimate,appointment,legitimate:appointment,telugu
+సోమవారం ఉదయం ఆసుపత్రి అపాయింట్మెంట్ నిర్ధారించబడింది. Thank you for keeping your details private.,legitimate,appointment,legitimate:appointment,telugu
+సోమవారం ఉదయం ఆసుపత్రి అపాయింట్మెంట్ నిర్ధారించబడింది. Contact support if the information looks incorrect.,legitimate,appointment,legitimate:appointment,telugu
+అధికారిక అప్లో మీ నెలవారీ స్టేట్మెంట్ డౌన్లోడ్ చేయండి.,legitimate,bank_statement,legitimate:bank_statement,telugu
+అధికారిక అప్లో మీ నెలవారీ స్టేట్మెంట్ డౌన్లోడ్ చేయండి. No action is needed unless you want to review it.,legitimate,bank_statement,legitimate:bank_statement,telugu
+అధికారిక అప్లో మీ నెలవారీ స్టేట్మెంట్ డౌన్లోడ్ చేయండి. You may verify this through the official app.,legitimate,bank_statement,legitimate:bank_statement,telugu
+అధికారిక అప్లో మీ నెలవారీ స్టేట్మెంట్ డౌన్లోడ్ చేయండి. The reference number is available in your account.,legitimate,bank_statement,legitimate:bank_statement,telugu
+అధికారిక అప్లో మీ నెలవారీ స్టేట్మెంట్ డౌన్లోడ్ చేయండి. Thank you for keeping your details private.,legitimate,bank_statement,legitimate:bank_statement,telugu
+అధికారిక అప్లో మీ నెలవారీ స్టేట్మెంట్ డౌన్లోడ్ చేయండి. Contact support if the information looks incorrect.,legitimate,bank_statement,legitimate:bank_statement,telugu
+మీకు ఎంపిక చేసిన ప్రశ్నల ధృవీకరణ తర్వాత సహాయం లభిస్తుంది.,legitimate,customer_support,legitimate:customer_support,telugu
+మీకు ఎంపిక చేసిన ప్రశ్నల ధృవీకరణ తర్వాత సహాయం లభిస్తుంది. No action is needed unless you want to review it.,legitimate,customer_support,legitimate:customer_support,telugu
+మీకు ఎంపిక చేసిన ప్రశ్నల ధృవీకరణ తర్వాత సహాయం లభిస్తుంది. You may verify this through the official app.,legitimate,customer_support,legitimate:customer_support,telugu
+మీకు ఎంపిక చేసిన ప్రశ్నల ధృవీకరణ తర్వాత సహాయం లభిస్తుంది. The reference number is available in your account.,legitimate,customer_support,legitimate:customer_support,telugu
+మీకు ఎంపిక చేసిన ప్రశ్నల ధృవీకరణ తర్వాత సహాయం లభిస్తుంది. Thank you for keeping your details private.,legitimate,customer_support,legitimate:customer_support,telugu
+మీకు ఎంపిక చేసిన ప్రశ్నల ధృవీకరణ తర్వాత సహాయం లభిస్తుంది. Contact support if the information looks incorrect.,legitimate,customer_support,legitimate:customer_support,telugu
+మీ కిరాణా ఆర్డర్ డెలివరీకి బయలుదేరింది.,legitimate,delivery,legitimate:delivery,telugu
+మీ కిరాణా ఆర్డర్ డెలివరీకి బయలుదేరింది. No action is needed unless you want to review it.,legitimate,delivery,legitimate:delivery,telugu
+మీ కిరాణా ఆర్డర్ డెలివరీకి బయలుదేరింది. You may verify this through the official app.,legitimate,delivery,legitimate:delivery,telugu
+మీ కిరాణా ఆర్డర్ డెలివరీకి బయలుదేరింది. The reference number is available in your account.,legitimate,delivery,legitimate:delivery,telugu
+మీ కిరాణా ఆర్డర్ డెలివరీకి బయలుదేరింది. Thank you for keeping your details private.,legitimate,delivery,legitimate:delivery,telugu
+మీ కిరాణా ఆర్డర్ డెలివరీకి బయలుదేరింది. Contact support if the information looks incorrect.,legitimate,delivery,legitimate:delivery,telugu
+శనివారం సాయంత్రం సామాజిక విందుకు చేరినందుకు ధన్యవాదాలు.,legitimate,social,legitimate:social,telugu
+శనివారం సాయంత్రం సామాజిక విందుకు చేరినందుకు ధన్యవాదాలు. No action is needed unless you want to review it.,legitimate,social,legitimate:social,telugu
+శనివారం సాయంత్రం సామాజిక విందుకు చేరినందుకు ధన్యవాదాలు. You may verify this through the official app.,legitimate,social,legitimate:social,telugu
+శనివారం సాయంత్రం సామాజిక విందుకు చేరినందుకు ధన్యవాదాలు. The reference number is available in your account.,legitimate,social,legitimate:social,telugu
+శనివారం సాయంత్రం సామాజిక విందుకు చేరినందుకు ధన్యవాదాలు. Thank you for keeping your details private.,legitimate,social,legitimate:social,telugu
+శనివారం సాయంత్రం సామాజిక విందుకు చేరినందుకు ధన్యవాదాలు. Contact support if the information looks incorrect.,legitimate,social,legitimate:social,telugu

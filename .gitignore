@@ -1,0 +1,17 @@
+.venv/
+.venv-win/
+__pycache__/
+.pytest_cache/
+.env
+*.py[cod]
+.coverage
+htmlcov/
+dist/
+build/
+
+
+.streamlit/secrets.toml
+
+.streamlit/secrets.toml
+
+.venv*/

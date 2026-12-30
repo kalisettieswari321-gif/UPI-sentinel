@@ -1,0 +1,5 @@
+NPCI UPI awareness: UPI users should keep their registered mobile number and banking details secure. Never reveal the UPI PIN to another person. Banks and payment service providers do not need a user to share a PIN or OTP by phone or chat.
+
+A collect request may ask a recipient to approve a payment. Read the displayed name, amount, and purpose before authorizing any transaction. Remote assistance should not be accepted from unknown callers.
+
+Official NPCI UPI information is available at https://www.npci.org.in/what-we-do/upi/product-overview.

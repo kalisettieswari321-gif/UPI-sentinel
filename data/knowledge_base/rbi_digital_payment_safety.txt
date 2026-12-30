@@ -1,0 +1,5 @@
+RBI digital-payment safety: Digital payment users should verify the recipient, transaction amount, and transaction purpose before authorizing a payment. Report unauthorized digital transactions promptly through the bank or payment service provider's official channels.
+
+Official RBI awareness and complaint information is available at https://www.rbi.org.in/ and https://rbidocs.rbi.org.in/. Users should not treat a message, caller, or shortened link as genuine solely because it mentions a bank or regulator.
+
+If financial loss occurs, notify the bank or UPI provider promptly and use applicable official complaint channels. This local summary does not replace official RBI publications or legal advice.

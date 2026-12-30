@@ -1,0 +1,283 @@
+{
+  "dataset_rows": 360,
+  "class_distribution": {
+    "scam": 180,
+    "legitimate": 180
+  },
+  "language_distribution": {
+    "english": 120,
+    "hindi": 120,
+    "telugu": 120
+  },
+  "train_rows": 288,
+  "test_rows": 72,
+  "group_split": {
+    "strategy": "StratifiedGroupKFold by label and category across languages",
+    "train_groups": 16,
+    "test_groups": 4,
+    "overlap_groups": [],
+    "overlap_count": 0,
+    "train_class_distribution": {
+      "scam": 144,
+      "legitimate": 144
+    },
+    "test_class_distribution": {
+      "scam": 36,
+      "legitimate": 36
+    },
+    "cross_validation": "StratifiedGroupKFold (4 balanced folds) on training groups",
+    "cross_validation_fold_overlap_counts": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "cross_validation_fold_class_distributions": [
+      {
+        "scam": 36,
+        "legitimate": 36
+      },
+      {
+        "scam": 36,
+        "legitimate": 36
+      },
+      {
+        "scam": 36,
+        "legitimate": 36
+      },
+      {
+        "scam": 36,
+        "legitimate": 36
+      }
+    ]
+  },
+  "best_model": "logistic_regression",
+  "model_comparison": {
+    "logistic_regression": {
+      "cv_f1_macro_mean": 0.9270531711806069,
+      "cv_f1_macro_std": 0.01151345857309715,
+      "test_metrics": {
+        "accuracy": 0.9027777777777778,
+        "precision_scam": 0.9393939393939394,
+        "recall_scam": 0.8611111111111112,
+        "f1_scam": 0.8985507246376812,
+        "confusion_matrix_labels": [
+          "legitimate",
+          "scam"
+        ],
+        "confusion_matrix": [
+          [
+            34,
+            2
+          ],
+          [
+            5,
+            31
+          ]
+        ],
+        "classification_report": {
+          "legitimate": {
+            "precision": 0.8717948717948718,
+            "recall": 0.9444444444444444,
+            "f1-score": 0.9066666666666666,
+            "support": 36.0
+          },
+          "scam": {
+            "precision": 0.9393939393939394,
+            "recall": 0.8611111111111112,
+            "f1-score": 0.8985507246376812,
+            "support": 36.0
+          },
+          "accuracy": 0.9027777777777778,
+          "macro avg": {
+            "precision": 0.9055944055944056,
+            "recall": 0.9027777777777778,
+            "f1-score": 0.9026086956521739,
+            "support": 72.0
+          },
+          "weighted avg": {
+            "precision": 0.9055944055944055,
+            "recall": 0.9027777777777778,
+            "f1-score": 0.9026086956521738,
+            "support": 72.0
+          }
+        }
+      }
+    },
+    "multinomial_naive_bayes": {
+      "cv_f1_macro_mean": 0.9235869844928306,
+      "cv_f1_macro_std": 0.015540252223817358,
+      "test_metrics": {
+        "accuracy": 0.8888888888888888,
+        "precision_scam": 0.9666666666666667,
+        "recall_scam": 0.8055555555555556,
+        "f1_scam": 0.8787878787878788,
+        "confusion_matrix_labels": [
+          "legitimate",
+          "scam"
+        ],
+        "confusion_matrix": [
+          [
+            35,
+            1
+          ],
+          [
+            7,
+            29
+          ]
+        ],
+        "classification_report": {
+          "legitimate": {
+            "precision": 0.8333333333333334,
+            "recall": 0.9722222222222222,
+            "f1-score": 0.8974358974358975,
+            "support": 36.0
+          },
+          "scam": {
+            "precision": 0.9666666666666667,
+            "recall": 0.8055555555555556,
+            "f1-score": 0.8787878787878788,
+            "support": 36.0
+          },
+          "accuracy": 0.8888888888888888,
+          "macro avg": {
+            "precision": 0.9,
+            "recall": 0.8888888888888888,
+            "f1-score": 0.8881118881118881,
+            "support": 72.0
+          },
+          "weighted avg": {
+            "precision": 0.8999999999999999,
+            "recall": 0.8888888888888888,
+            "f1-score": 0.8881118881118881,
+            "support": 72.0
+          }
+        }
+      }
+    },
+    "random_forest": {
+      "cv_f1_macro_mean": 0.9094369165630438,
+      "cv_f1_macro_std": 0.025026198052483566,
+      "test_metrics": {
+        "accuracy": 0.9444444444444444,
+        "precision_scam": 0.9210526315789473,
+        "recall_scam": 0.9722222222222222,
+        "f1_scam": 0.9459459459459459,
+        "confusion_matrix_labels": [
+          "legitimate",
+          "scam"
+        ],
+        "confusion_matrix": [
+          [
+            33,
+            3
+          ],
+          [
+            1,
+            35
+          ]
+        ],
+        "classification_report": {
+          "legitimate": {
+            "precision": 0.9705882352941176,
+            "recall": 0.9166666666666666,
+            "f1-score": 0.9428571428571428,
+            "support": 36.0
+          },
+          "scam": {
+            "precision": 0.9210526315789473,
+            "recall": 0.9722222222222222,
+            "f1-score": 0.9459459459459459,
+            "support": 36.0
+          },
+          "accuracy": 0.9444444444444444,
+          "macro avg": {
+            "precision": 0.9458204334365325,
+            "recall": 0.9444444444444444,
+            "f1-score": 0.9444015444015443,
+            "support": 72.0
+          },
+          "weighted avg": {
+            "precision": 0.9458204334365325,
+            "recall": 0.9444444444444444,
+            "f1-score": 0.9444015444015444,
+            "support": 72.0
+          }
+        }
+      }
+    }
+  },
+  "previous_random_row_split_evaluation": {
+    "split_strategy": "previous stratified row split; group leakage was possible",
+    "best_model": "logistic_regression",
+    "metrics": {
+      "cv_f1_macro_mean": 0.996295025728988,
+      "cv_f1_macro_std": 0.007409948542024036,
+      "test_metrics": {
+        "accuracy": 0.9888888888888889,
+        "precision_scam": 0.9782608695652174,
+        "recall_scam": 1.0,
+        "f1_scam": 0.989010989010989,
+        "confusion_matrix_labels": [
+          "legitimate",
+          "scam"
+        ],
+        "confusion_matrix": [
+          [
+            44,
+            1
+          ],
+          [
+            0,
+            45
+          ]
+        ],
+        "classification_report": {
+          "legitimate": {
+            "precision": 1.0,
+            "recall": 0.9777777777777777,
+            "f1-score": 0.9887640449438202,
+            "support": 45.0
+          },
+          "scam": {
+            "precision": 0.9782608695652174,
+            "recall": 1.0,
+            "f1-score": 0.989010989010989,
+            "support": 45.0
+          },
+          "accuracy": 0.9888888888888889,
+          "macro avg": {
+            "precision": 0.9891304347826086,
+            "recall": 0.9888888888888889,
+            "f1-score": 0.9888875169774046,
+            "support": 90.0
+          },
+          "weighted avg": {
+            "precision": 0.9891304347826086,
+            "recall": 0.9888888888888889,
+            "f1-score": 0.9888875169774047,
+            "support": 90.0
+          }
+        }
+      }
+    }
+  },
+  "false_positive_and_negative_examples": {
+    "false_positives": [
+      "Please pay the electricity bill before the due date.",
+      "कृपया नियत तारीख से पहले बिजली बिल का भुगतान करें."
+    ],
+    "false_negatives": [
+      "Your bank account will be blocked unless you verify it today.",
+      "Your bank account will be blocked unless you verify it today. Please act now.",
+      "Your bank account will be blocked unless you verify it today. The offer expires shortly.",
+      "Download AnyDesk and share the screen code with our officer.",
+      "AnyDesk డౌన్లోడ్ చేసి స్క్రీన్ కోడ్ అధికారికి ఇవ్వండి."
+    ]
+  },
+  "limitations": [
+    "Synthetic data does not represent real-world message distribution.",
+    "Multilingual examples are generated templates, not native-speaker corpora.",
+    "High scores may reflect repeated phrasing rather than real fraud detection."
+  ]
+}

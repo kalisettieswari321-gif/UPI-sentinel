@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="UPI Sentinel logo">
+  <defs>
+    <linearGradient id="shield" x1="10" y1="8" x2="54" y2="58" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#7BEAFF"/>
+      <stop offset=".55" stop-color="#21A8FF"/>
+      <stop offset="1" stop-color="#7B61FF"/>
+    </linearGradient>
+    <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="2.2" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <path d="M32 4 53 12v15c0 13.2-8.1 24.8-21 31C19.1 51.8 11 40.2 11 27V12l21-8Z"
+        fill="#0A1B30" stroke="url(#shield)" stroke-width="3" filter="url(#glow)"/>
+  <path d="M21.5 31.5 28.5 38.5 43 23"
+        fill="none" stroke="#65E8FF" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
